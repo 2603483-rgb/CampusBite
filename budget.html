@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="CampusBite - university cafe pre-ordering.">
+  <title>Budget Bites – CampusBite</title>
+  <link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
+  <!-- Google Font (optional): if offline, the site falls back to Segoe UI / system fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/student.css">
+</head>
+<body data-page="budget">
+  <!-- Navbar is created by js/common.js -->
+  <div id="site-header"></div>
+
+  <main class="page-content">
+    <header class="page-header">
+      <div class="container">
+        <span class="eyebrow">Smart Pick &middot; Budget Bites</span>
+        <h1>Eat well on any budget</h1>
+        <p>Enter how much you want to spend. We'll suggest food, combos and deals that never go over it.</p>
+      </div>
+    </header>
+    <div class="container">
+      <form class="card" id="budget-form" novalidate style="margin-bottom:24px">
+        <label for="budget-input">My budget</label>
+        <div class="inline-form">
+          <div class="budget-input-wrap">
+            <span>Rs.</span>
+            <input type="number" id="budget-input" min="50" max="20000" step="10" placeholder="300">
+          </div>
+          <button type="submit" class="btn btn-primary">Show options</button>
+        </div>
+        <div class="budget-presets" id="budget-presets">
+          <button type="button" class="chip" data-budget="200">Rs. 200</button>
+          <button type="button" class="chip" data-budget="300">Rs. 300</button>
+          <button type="button" class="chip" data-budget="500">Rs. 500</button>
+          <button type="button" class="chip" data-budget="800">Rs. 800</button>
+          <button type="button" class="chip" data-budget="1500">Rs. 1,500</button>
+        </div>
+        <div class="budget-filters">
+          <select id="budget-category" aria-label="Category"><option value="All">All categories</option></select>
+          <select id="budget-sort" aria-label="Sort">
+            <option value="price-high">Best use of budget first</option>
+            <option value="price-low">Cheapest first</option>
+          </select>
+          <label class="checkbox-label"><input type="checkbox" id="filling-only"> Filling meals only</label>
+        </div>
+      </form>
+      <div id="budget-results"></div>
+    </div>
+  </main>
+
+  <!-- Footer is created by js/common.js -->
+  <div id="site-footer"></div>
+
+  <script src="js/data.js"></script>
+  <script src="js/storage.js"></script>
+  <script src="js/common.js"></script>
+  <script src="js/cart.js"></script>
+  <script src="js/customization.js"></script>
+  <script src="js/menu.js"></script>
+  <script src="js/deals.js"></script>
+  <script src="js/budget.js"></script>
+</body>
+</html>

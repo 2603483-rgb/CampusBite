@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="CampusBite - university cafe pre-ordering.">
+  <title>Checkout – CampusBite</title>
+  <link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
+  <!-- Google Font (optional): if offline, the site falls back to Segoe UI / system fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/student.css">
+</head>
+<body data-page="checkout">
+  <!-- Navbar is created by js/common.js -->
+  <div id="site-header"></div>
+
+  <main class="page-content">
+    <header class="page-header">
+      <div class="container">
+        <h1>Checkout</h1>
+        <p>Almost done! Tell us when you'll pick up your food.</p>
+      </div>
+    </header>
+    <div class="container">
+      <div class="checkout-layout" id="checkout-layout">
+        <form id="checkout-form" class="card" novalidate>
+          <div class="checkout-section">
+            <h2><span class="step-num">1</span> Your details</h2>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="co-name">Student name</label>
+                <input type="text" id="co-name" autocomplete="name" required>
+              </div>
+              <div class="form-group">
+                <label for="co-student-id">Student ID</label>
+                <input type="text" id="co-student-id" placeholder="FA24-BCS-001" required>
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="co-phone">Contact number</label>
+              <input type="tel" id="co-phone" placeholder="0300-1234567" required>
+              <small class="field-hint">Only used by the café to call you about your order.</small>
+            </div>
+          </div>
+
+          <div class="checkout-section">
+            <h2><span class="step-num">2</span> Pickup time</h2>
+            <div class="form-group">
+              <label for="pickup-time">When will you collect your order?</label>
+              <select id="pickup-time" required></select>
+              <small class="field-hint" id="pickup-hint"></small>
+            </div>
+            <div class="form-group">
+              <label for="co-notes">Special instructions (optional) <span class="char-count" id="notes-count">0/200</span></label>
+              <textarea id="co-notes" maxlength="200" placeholder="e.g. less spicy, extra ketchup, no onions"></textarea>
+            </div>
+          </div>
+
+          <div class="checkout-section">
+            <h2><span class="step-num">3</span> Payment</h2>
+            <div class="payment-options" id="payment-options">
+              <label class="payment-option"><input type="radio" name="payment" value="Pay at Café" checked>
+                <span><strong>Pay at Café</strong><small>Pay at the counter when you collect your order.</small></span></label>
+              <label class="payment-option"><input type="radio" name="payment" value="Cash on Pickup">
+                <span><strong>Cash on Pickup</strong><small>Keep exact change ready to save time.</small></span></label>
+              <label class="payment-option"><input type="radio" name="payment" value="Simulated Online Payment">
+                <span><strong>Simulated Online Payment</strong><small>Demo only: shows how online payment would feel.</small></span></label>
+            </div>
+            <div class="notice notice-warning small" id="online-note" hidden style="margin-top:12px">
+              <strong>Demonstration only.</strong> CampusBite does not collect card numbers, CVV or bank details. Clicking "Place Order" will simulate a successful payment.
+            </div>
+          </div>
+
+          <button type="submit" class="btn btn-primary btn-lg btn-block" id="place-order-btn">Place Order</button>
+        </form>
+
+        <aside class="card summary-card" id="checkout-summary"></aside>
+      </div>
+    </div>
+
+    <!-- Shown for 1.5 seconds during the simulated online payment -->
+    <div class="modal-overlay" id="payment-overlay">
+      <div class="modal processing-box">
+        <div class="spinner"></div>
+        <h3>Processing demo payment...</h3>
+        <p class="muted small">No real money is charged. This is a simulation.</p>
+      </div>
+    </div>
+  </main>
+
+  <!-- Footer is created by js/common.js -->
+  <div id="site-footer"></div>
+
+  <script src="js/data.js"></script>
+  <script src="js/storage.js"></script>
+  <script src="js/common.js"></script>
+  <script src="js/customization.js"></script>
+  <script src="js/cart.js"></script>
+  <script src="js/queue.js"></script>
+  <script src="js/checkout.js"></script>
+</body>
+</html>

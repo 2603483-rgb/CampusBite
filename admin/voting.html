@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Food of the Day & Voting – CampusBite Admin</title>
+  <link rel="icon" href="../assets/images/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/admin.css">
+</head>
+<!-- data-base="../" tells common.js that this page is one folder deeper -->
+<body class="admin-body" data-base="../" data-admin-page="voting">
+  <div class="admin-layout">
+    <!-- Sidebar is created by js/admin.js -->
+    <aside class="admin-sidebar" id="admin-sidebar"></aside>
+
+    <div class="admin-main">
+      <header class="admin-topbar">
+        <button type="button" id="sidebar-toggle" aria-label="Open menu"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button>
+        <h1>Food of the Day &amp; Voting</h1>
+        <div id="admin-user"></div>
+      </header>
+
+      <main class="admin-content">
+        <div class="two-col">
+          <section class="card">
+            <h2 style="font-size:1.1rem">Food of the Day</h2>
+            <p class="muted small">The selected item appears on the student homepage as today's special.</p>
+            <div class="form-group">
+              <label for="fotd-select">Choose a menu item</label>
+              <select id="fotd-select"></select>
+            </div>
+            <div id="fotd-preview" style="margin-bottom:16px"></div>
+            <button type="button" class="btn btn-primary" id="fotd-save">Set as Food of the Day</button>
+          </section>
+
+          <section class="card">
+            <h2 style="font-size:1.1rem">Tomorrow's Special – Student Poll</h2>
+            <p class="muted small">Each browser can vote once per poll round.</p>
+            <div class="mini-stats" id="poll-summary"></div>
+            <div class="form-group">
+              <label for="poll-question">Poll question</label>
+              <div class="inline-form" style="display:flex;gap:10px">
+                <input type="text" id="poll-question" maxlength="80">
+                <button type="button" class="btn btn-outline" id="save-question">Save</button>
+              </div>
+            </div>
+            <div id="poll-options-admin"></div>
+            <form id="add-option-form" novalidate style="display:flex;gap:10px;margin-top:16px">
+              <input type="text" id="new-option" maxlength="40" placeholder="New option, e.g. Chicken Shawarma" aria-label="New poll option">
+              <button type="submit" class="btn btn-primary">Add</button>
+            </form>
+            <hr style="border:none;border-top:1px solid var(--border);margin:20px 0 14px">
+            <button type="button" class="btn btn-danger btn-sm" id="reset-poll">Reset poll (start new round)</button>
+          </section>
+        </div>
+      </main>
+    </div>
+  </div>
+
+  <script src="../js/data.js"></script>
+  <script src="../js/storage.js"></script>
+  <script src="../js/common.js"></script>
+  <script src="../js/admin.js"></script>
+  <script src="../js/voting.js"></script>
+  <script src="../js/admin-voting.js"></script>
+</body>
+</html>

@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="CampusBite - university cafe pre-ordering.">
+  <title>Menu – CampusBite</title>
+  <link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
+  <!-- Google Font (optional): if offline, the site falls back to Segoe UI / system fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/student.css">
+</head>
+<body data-page="menu">
+  <!-- Navbar is created by js/common.js -->
+  <div id="site-header"></div>
+
+  <main class="page-content">
+    <header class="page-header">
+      <div class="container">
+        <span class="eyebrow">Café Menu</span>
+        <h1>What are you craving?</h1>
+        <p>Parathas, burgers, biryani, chai and more. Search, filter and customize your food exactly the way you like it.</p>
+      </div>
+    </header>
+
+    <div class="container layout-with-aside">
+      <div>
+        <div class="menu-toolbar">
+          <div class="search-box">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+            <input type="search" id="menu-search" placeholder="Search food, e.g. zinger, chai, biryani..." aria-label="Search food">
+          </div>
+          <select id="menu-sort" aria-label="Sort menu">
+            <option value="recommended">Sort: Recommended</option>
+            <option value="price-low">Price: Low to High</option>
+            <option value="price-high">Price: High to Low</option>
+            <option value="popular">Most Popular</option>
+            <option value="fastest">Fastest to Prepare</option>
+          </select>
+          <label class="checkbox-label"><input type="checkbox" id="available-only"> Available only</label>
+        </div>
+
+        <div class="chip-row menu-chips" id="category-chips"></div>
+
+        <div class="results-bar"><p id="results-count"></p></div>
+        <div class="card-grid" id="menu-grid"></div>
+      </div>
+
+      <aside class="sticky-aside">
+        <div id="menu-queue" data-queue-widget></div>
+        <div class="card">
+          <h3>Short on time?</h3>
+          <p class="muted small">Break-Time Mode shows only food that will be ready before your next lecture.</p>
+          <a class="btn btn-outline btn-sm btn-block" href="break-time.html">Open Break-Time Mode</a>
+        </div>
+        <div class="card">
+          <h3>10% student discount</h3>
+          <p class="muted small" style="margin:0">Spend Rs. 1,500 or more on menu items and get 10% off automatically at checkout. Deals already have their own discount.</p>
+        </div>
+      </aside>
+    </div>
+  </main>
+
+  <!-- Footer is created by js/common.js -->
+  <div id="site-footer"></div>
+
+  <script src="js/data.js"></script>
+  <script src="js/storage.js"></script>
+  <script src="js/common.js"></script>
+  <script src="js/cart.js"></script>
+  <script src="js/customization.js"></script>
+  <script src="js/menu.js"></script>
+  <script src="js/deals.js"></script>
+  <script src="js/queue.js"></script>
+</body>
+</html>

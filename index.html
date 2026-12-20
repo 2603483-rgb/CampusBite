@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="CampusBite - university cafe pre-ordering.">
+  <title>CampusBite – Your Campus. Your Food. Your Time.</title>
+  <link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
+  <!-- Google Font (optional): if offline, the site falls back to Segoe UI / system fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/student.css">
+</head>
+<body data-page="home">
+  <!-- Navbar is created by js/common.js -->
+  <div id="site-header"></div>
+
+  <main>
+    <!-- ===== Hero ===== -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <span class="hero-pill"><b>New</b> Pre-order between lectures &amp; skip the queue</span>
+          <h1>Your Campus.<br>Your Food.<br><span>Your Time.</span></h1>
+          <p class="hero-lead">CampusBite lets you order from the university café before your break starts. Check the queue, customize your food, and pick it up when it's ready, without spending your whole break in line.</p>
+          <div class="btn-row">
+            <a class="btn btn-primary btn-lg" href="break-time.html">Order Now</a>
+            <a class="btn btn-outline btn-lg" href="menu.html">Explore Menu</a>
+          </div>
+          <div class="hero-stats">
+            <div><strong>30+</strong><span>café favourites</span></div>
+            <div><strong>7</strong><span>student deals</span></div>
+            <div><strong>Rs. 80</strong><span>cheapest bite</span></div>
+          </div>
+        </div>
+        <div class="hero-visual">
+          <div class="hero-card">
+            <div class="hero-card-img" id="hero-image"></div>
+            <div class="hero-card-info">
+              <div><small>Today's special</small><strong id="hero-fotd-name">Food of the Day</strong></div>
+              <span class="price" id="hero-fotd-price"></span>
+            </div>
+          </div>
+          <!-- Live café status (filled by home.js using queue.js) -->
+          <div class="hero-chip" id="hero-queue"></div>
+          <div class="hero-chip hero-chip-time">
+            <span class="chip-icon"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg></span>
+            <div><strong>10 min break?</strong><small>We'll show what fits</small></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== The problem we solve ===== -->
+    <section class="problem-strip">
+      <div class="container problem-grid">
+        <div><strong>15 min</strong><span>a typical break between lectures</span></div>
+        <div><strong>&frac12;</strong><span>of it can be lost standing in the café queue</span></div>
+        <div><strong>0 min</strong><span>in line when your order is ready on arrival</span></div>
+      </div>
+    </section>
+
+    <!-- ===== Student Deals ===== -->
+    <section class="section deals-section" id="deals">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="deals-banner-tag">Student Deals</span>
+            <h2>Deals made for every kind of squad</h2>
+            <p>From solo survivors to the entire backbench. Bigger groups, bigger savings. Every deal can be customized.</p>
+          </div>
+          <a class="btn btn-dark" href="deals.html">See all deals</a>
+        </div>
+        <div class="card-grid deal-grid" id="home-deals"></div>
+      </div>
+    </section>
+
+    <!-- ===== Food of the Day + Voting ===== -->
+    <section class="section section-white" id="vote">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow">Today at the café</span>
+            <h2>Food of the Day &amp; tomorrow's vote</h2>
+            <p>Try today's special, and help decide what the café cooks tomorrow.</p>
+          </div>
+        </div>
+        <div class="fotd-vote-grid">
+          <div id="fotd-box"></div>
+          <div id="poll-box"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Featured food ===== -->
+    <section class="section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow">Most ordered</span>
+            <h2>Campus favourites</h2>
+            <p>The food students order the most, from crispy parathas to the legendary zinger.</p>
+          </div>
+          <a class="btn btn-outline" href="menu.html">Full menu</a>
+        </div>
+        <div class="card-grid" id="featured-grid"></div>
+      </div>
+    </section>
+
+    <!-- ===== Special features ===== -->
+    <section class="section section-dark">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow">Why CampusBite</span>
+            <h2>Smart tools built around your timetable</h2>
+            <p style="color:#9aa2ab">Not just another food menu. These features help you eat well when time and money are short.</p>
+          </div>
+        </div>
+        <div class="features-grid">
+          <a class="feature-card" href="break-time.html">
+            <span class="feature-icon"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg></span>
+            <h3>Break-Time Mode</h3><p>Tell us how long your break is. We show food that will be ready in time.</p><span class="feature-link">Try it &rarr;</span>
+          </a>
+          <a class="feature-card" href="menu.html">
+            <span class="feature-icon"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h4l3-8 4 16 3-8h4"/></svg></span>
+            <h3>Smart Queue</h3><p>See how busy the café is and an estimated waiting time before you order.</p><span class="feature-link">Check the queue &rarr;</span>
+          </a>
+          <a class="feature-card" href="budget.html">
+            <span class="feature-icon"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="6" width="20" height="14" rx="2"/><path d="M16 13h2M2 10h20"/></svg></span>
+            <h3>Budget Bites</h3><p>Only Rs. 300 left this week? Get meals and combos that fit your budget.</p><span class="feature-link">Find meals &rarr;</span>
+          </a>
+          <a class="feature-card" href="group-order.html">
+            <span class="feature-icon"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.9M16 3.1a4 4 0 0 1 0 7.8"/></svg></span>
+            <h3>Group Ordering</h3><p>Combine everyone's food into one order with a clear per-person bill.</p><span class="feature-link">Start a group &rarr;</span>
+          </a>
+          <a class="feature-card" href="#vote">
+            <span class="feature-icon"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 11l3 3 8-8"/><path d="M20 12v7a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h9"/></svg></span>
+            <h3>Student Voting</h3><p>Vote for tomorrow's special and see live results from this browser's demo poll.</p><span class="feature-link">Vote now &rarr;</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Live queue + how it works ===== -->
+    <section class="section">
+      <div class="container layout-with-aside">
+        <div>
+          <span class="eyebrow">How it works</span>
+          <h2>Order in 4 simple steps</h2>
+          <ol class="steps-list">
+            <li><strong>Choose</strong> food from the menu, a deal, or a Smart Pick.</li>
+            <li><strong>Customize</strong> it: patty, spice level, extras, drink flavour.</li>
+            <li><strong>Pick a time</strong> and pay at the café (or try the simulated online payment).</li>
+            <li><strong>Track</strong> your order and collect it when it says <em>Ready for Pickup</em>.</li>
+          </ol>
+          <a class="btn btn-primary" href="menu.html">Start ordering</a>
+        </div>
+        <div id="home-queue" data-queue-widget></div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer is created by js/common.js -->
+  <div id="site-footer"></div>
+
+  <script src="js/data.js"></script>
+  <script src="js/storage.js"></script>
+  <script src="js/common.js"></script>
+  <script src="js/cart.js"></script>
+  <script src="js/customization.js"></script>
+  <script src="js/menu.js"></script>
+  <script src="js/deals.js"></script>
+  <script src="js/queue.js"></script>
+  <script src="js/voting.js"></script>
+  <script src="js/home.js"></script>
+</body>
+</html>

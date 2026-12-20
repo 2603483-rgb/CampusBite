@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="CampusBite - university cafe pre-ordering.">
+  <title>Group Ordering – CampusBite</title>
+  <link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
+  <!-- Google Font (optional): if offline, the site falls back to Segoe UI / system fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/student.css">
+</head>
+<body data-page="group-order">
+  <!-- Navbar is created by js/common.js -->
+  <div id="site-header"></div>
+
+  <main class="page-content">
+    <header class="page-header">
+      <div class="container">
+        <span class="eyebrow">Smart Pick &middot; Group Ordering</span>
+        <h1>One order for the whole group</h1>
+        <p>Sitting with friends? Add everyone's name, choose food for each person, and send it as <strong>one group order</strong> with a clear per-person bill. Everything is built on this one device.</p>
+      </div>
+    </header>
+    <div class="container layout-with-aside">
+      <div>
+        <div class="card">
+          <div class="group-setup">
+            <div class="form-group" style="margin:0">
+              <label for="group-name">Group name</label>
+              <input type="text" id="group-name" maxlength="30" placeholder="e.g. CS Section B">
+            </div>
+            <form id="participant-form" novalidate>
+              <label for="participant-name">Add a person</label>
+              <div class="inline-form">
+                <input type="text" id="participant-name" maxlength="30" placeholder="Friend's name">
+                <button type="submit" class="btn btn-primary">Add</button>
+              </div>
+            </form>
+          </div>
+          <p class="small muted" style="margin:14px 0 0">Need a quick demo? <button type="button" class="link-btn" id="group-example">Load an example group of 4 friends</button></p>
+        </div>
+        <div class="participants" id="participants"></div>
+      </div>
+      <aside class="sticky-aside">
+        <div class="card" id="group-summary"></div>
+      </aside>
+    </div>
+
+    <!-- Food picker pop-up -->
+    <div class="modal-overlay" id="picker">
+      <div class="modal" role="dialog" aria-modal="true" aria-labelledby="picker-title">
+        <button class="modal-close" type="button" id="picker-close" aria-label="Close">&times;</button>
+        <div class="modal-header"><h3 id="picker-title">Add food</h3></div>
+        <div class="modal-body">
+          <input type="search" id="picker-search" placeholder="Search the menu..." aria-label="Search the menu">
+          <div class="picker-list" id="picker-list"></div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <!-- Footer is created by js/common.js -->
+  <div id="site-footer"></div>
+
+  <script src="js/data.js"></script>
+  <script src="js/storage.js"></script>
+  <script src="js/common.js"></script>
+  <script src="js/cart.js"></script>
+  <script src="js/customization.js"></script>
+  <script src="js/menu.js"></script>
+  <script src="js/deals.js"></script>
+  <script src="js/group-order.js"></script>
+</body>
+</html>

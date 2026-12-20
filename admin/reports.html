@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sales & Reports – CampusBite Admin</title>
+  <link rel="icon" href="../assets/images/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/admin.css">
+</head>
+<!-- data-base="../" tells common.js that this page is one folder deeper -->
+<body class="admin-body" data-base="../" data-admin-page="reports">
+  <div class="admin-layout">
+    <!-- Sidebar is created by js/admin.js -->
+    <aside class="admin-sidebar" id="admin-sidebar"></aside>
+
+    <div class="admin-main">
+      <header class="admin-topbar">
+        <button type="button" id="sidebar-toggle" aria-label="Open menu"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button>
+        <h1>Sales &amp; Reports</h1>
+        <div id="admin-user"></div>
+      </header>
+
+      <main class="admin-content">
+        <div class="report-header">
+          <h2>CampusBite – Sales Report</h2>
+        </div>
+        <div class="admin-toolbar no-print">
+          <select id="report-range" aria-label="Report period">
+            <option value="today">Today</option>
+            <option value="7" selected>Last 7 days</option>
+            <option value="30">Last 30 days</option>
+            <option value="all">All time</option>
+            <option value="custom">Custom dates</option>
+          </select>
+          <div id="custom-dates" hidden style="display:flex;gap:8px;align-items:center">
+            <input type="date" id="report-from" aria-label="From date"> <span class="muted">to</span>
+            <input type="date" id="report-to" aria-label="To date">
+          </div>
+          <div class="toolbar-actions">
+            <button type="button" class="btn btn-outline" id="export-orders">Export orders CSV</button>
+            <button type="button" class="btn btn-dark" id="print-report">Print report</button>
+          </div>
+        </div>
+        <p class="muted small" id="report-period"></p>
+
+        <div class="stat-grid" id="report-cards"></div>
+
+        <div class="two-col">
+          <section class="card"><h2 style="font-size:1.05rem">Most popular food</h2><div id="report-items"></div></section>
+          <section class="card"><h2 style="font-size:1.05rem">Most popular deals</h2><div id="report-deals"></div></section>
+          <section class="card"><h2 style="font-size:1.05rem">Daily sales</h2><div id="report-daily"></div></section>
+          <section class="card"><h2 style="font-size:1.05rem">Orders by status</h2><div id="report-status"></div></section>
+        </div>
+        <p class="muted small" style="margin-top:16px">Sales include every order except rejected ones. All figures are calculated from orders saved in this browser.</p>
+      </main>
+    </div>
+  </div>
+
+  <script src="../js/data.js"></script>
+  <script src="../js/storage.js"></script>
+  <script src="../js/common.js"></script>
+  <script src="../js/admin.js"></script>
+  <script src="../js/admin-reports.js"></script>
+</body>
+</html>

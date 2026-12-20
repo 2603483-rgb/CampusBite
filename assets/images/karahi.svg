@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FFE4DC"/><stop offset="1" stop-color="#FFC2AE"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="300" fill="url(#bg)"/>
+  <circle cx="345" cy="40" r="90" fill="#fff" opacity="0.28"/>
+  <circle cx="40" cy="285" r="70" fill="#fff" opacity="0.22"/>
+  <g fill="#fff" opacity="0.5"><circle cx="60" cy="50" r="4"/><circle cx="82" cy="70" r="2.5"/><circle cx="350" cy="250" r="3.5"/><circle cx="372" cy="228" r="2"/></g>
+  <g transform="translate(200 160) scale(1.0)">
+<ellipse cx="0" cy="62" rx="150" ry="18" fill="#000" opacity="0.08"/><path d="M-150 -6 q-26 -10 -20 14 q6 14 26 6" stroke="#2B2B2B" stroke-width="10" fill="none"/><path d="M150 -6 q26 -10 20 14 q-6 14 -26 6" stroke="#2B2B2B" stroke-width="10" fill="none"/><path d="M-140 -4 Q-130 64 0 64 Q130 64 140 -4 Z" fill="#343434"/><ellipse cx="0" cy="-4" rx="140" ry="48" fill="#2B2B2B"/><ellipse cx="0" cy="-4" rx="126" ry="40" fill="#C8401E"/><ellipse cx="-30" cy="-14" rx="60" ry="16" fill="#E0592F" opacity="0.6"/><ellipse cx="-48" cy="-6" rx="22" ry="15" fill="#A13D15" transform="rotate(20 -48 -6)"/><ellipse cx="-52" cy="-10" rx="12" ry="6" fill="#C25A26" transform="rotate(20 -48 -6)"/><ellipse cx="6" cy="-16" rx="22" ry="15" fill="#A13D15" transform="rotate(-10 6 -16)"/><ellipse cx="2" cy="-20" rx="12" ry="6" fill="#C25A26" transform="rotate(-10 6 -16)"/><ellipse cx="52" cy="2" rx="22" ry="15" fill="#A13D15" transform="rotate(15 52 2)"/><ellipse cx="48" cy="-2" rx="12" ry="6" fill="#C25A26" transform="rotate(15 52 2)"/><ellipse cx="-14" cy="18" rx="22" ry="15" fill="#A13D15" transform="rotate(5 -14 18)"/><ellipse cx="-18" cy="14" rx="12" ry="6" fill="#C25A26" transform="rotate(5 -14 18)"/><ellipse cx="34" cy="22" rx="22" ry="15" fill="#A13D15" transform="rotate(-20 34 22)"/><ellipse cx="30" cy="18" rx="12" ry="6" fill="#C25A26" transform="rotate(-20 34 22)"/><path d="M-80 -20 l18 -6 M70 -24 l20 4 M-60 22 l16 4" stroke="#FFE7A8" stroke-width="4" stroke-linecap="round"/><path d="M-100 0 q30 -26 60 -10" stroke="#3FA34D" stroke-width="6" fill="none" stroke-linecap="round"/><circle cx="-20" cy="-30" r="4" fill="#3E9E4A"/><circle cx="20" cy="8" r="4" fill="#3E9E4A"/><circle cx="-70" cy="10" r="4" fill="#3E9E4A"/><circle cx="80" cy="-10" r="4" fill="#3E9E4A"/><circle cx="60" cy="-30" r="4" fill="#3E9E4A"/><circle cx="-40" cy="30" r="4" fill="#3E9E4A"/><circle cx="90" cy="14" r="4" fill="#3E9E4A"/>
+  </g>
+</svg>

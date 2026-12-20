@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="CampusBite - university cafe pre-ordering.">
+  <title>Student Deals – CampusBite</title>
+  <link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
+  <!-- Google Font (optional): if offline, the site falls back to Segoe UI / system fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/student.css">
+</head>
+<body data-page="deals">
+  <!-- Navbar is created by js/common.js -->
+  <div id="site-header"></div>
+
+  <main class="page-content">
+    <header class="page-header">
+      <div class="container">
+        <span class="eyebrow">Student Deals</span>
+        <h1>Deals for every squad size</h1>
+        <p>Choose a deal for your group, customize the burgers, drinks and extras, and save compared to ordering items separately.</p>
+      </div>
+    </header>
+    <div class="container">
+      <div class="chip-row" id="deal-filters" style="margin-bottom:24px">
+        <button type="button" class="chip active" data-people="all">All deals</button>
+        <button type="button" class="chip" data-people="1">Just me</button>
+        <button type="button" class="chip" data-people="2">2 people</button>
+        <button type="button" class="chip" data-people="3-5">3–5 people</button>
+        <button type="button" class="chip" data-people="6+">6+ people</button>
+      </div>
+      <div class="card-grid deal-grid" id="deals-grid"></div>
+    </div>
+  </main>
+
+  <!-- Footer is created by js/common.js -->
+  <div id="site-footer"></div>
+
+  <script src="js/data.js"></script>
+  <script src="js/storage.js"></script>
+  <script src="js/common.js"></script>
+  <script src="js/cart.js"></script>
+  <script src="js/customization.js"></script>
+  <script src="js/menu.js"></script>
+  <script src="js/deals.js"></script>
+</body>
+</html>

@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Students – CampusBite Admin</title>
+  <link rel="icon" href="../assets/images/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/admin.css">
+</head>
+<!-- data-base="../" tells common.js that this page is one folder deeper -->
+<body class="admin-body" data-base="../" data-admin-page="students">
+  <div class="admin-layout">
+    <!-- Sidebar is created by js/admin.js -->
+    <aside class="admin-sidebar" id="admin-sidebar"></aside>
+
+    <div class="admin-main">
+      <header class="admin-topbar">
+        <button type="button" id="sidebar-toggle" aria-label="Open menu"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button>
+        <h1>Student Records</h1>
+        <div id="admin-user"></div>
+      </header>
+
+      <main class="admin-content">
+        <div class="stat-grid" id="student-stats"></div>
+
+        <div class="card csv-card">
+          <div>
+            <h2 style="font-size:1.05rem;margin-bottom:4px">Students CSV file</h2>
+            <p class="muted small" style="margin:0">Download all student records as a CSV file (opens in Excel), or import a CSV file to add students back,
+            for example on another computer or after "Reset All Data". Passwords are saved only as SHA-256 hashes.</p>
+          </div>
+          <div class="toolbar-actions">
+            <button type="button" class="btn btn-primary" id="export-students">Download CSV</button>
+            <button type="button" class="btn btn-outline" id="import-students">Import CSV</button>
+            <input type="file" id="import-file" accept=".csv,text/csv" hidden>
+          </div>
+        </div>
+
+        <div class="admin-toolbar">
+          <div class="search-box">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+            <input type="search" id="student-search" placeholder="Search by name, student ID or email" aria-label="Search students">
+          </div>
+        </div>
+        <div class="card" style="padding:8px 12px">
+          <div class="table-wrap">
+            <table class="data-table responsive-table">
+              <thead><tr><th>Student</th><th>Student ID</th><th>Registered</th><th>Orders</th><th>Spent</th><th></th></tr></thead>
+              <tbody id="students-table-body"></tbody>
+            </table>
+          </div>
+        </div>
+      </main>
+    </div>
+  </div>
+
+  <script src="../js/data.js"></script>
+  <script src="../js/storage.js"></script>
+  <script src="../js/common.js"></script>
+  <script src="../js/admin.js"></script>
+  <script src="../js/admin-students.js"></script>
+</body>
+</html>

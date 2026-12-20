@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="CampusBite - university cafe pre-ordering.">
+  <title>Break-Time Mode – CampusBite</title>
+  <link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
+  <!-- Google Font (optional): if offline, the site falls back to Segoe UI / system fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/student.css">
+</head>
+<body data-page="break-time">
+  <!-- Navbar is created by js/common.js -->
+  <div id="site-header"></div>
+
+  <main class="page-content">
+    <header class="page-header">
+      <div class="container">
+        <span class="eyebrow">Smart Pick &middot; Break-Time Mode</span>
+        <h1>How long is your break?</h1>
+        <p>Pick your free time and we'll show food that should be ready before your next lecture, fastest first.</p>
+      </div>
+    </header>
+    <div class="container">
+      <div class="planner-card">
+        <div>
+          <h2>I have...</h2>
+          <div class="break-options" id="break-options">
+            <button type="button" class="break-option" data-minutes="5"><strong>5</strong><span>minutes</span></button>
+            <button type="button" class="break-option" data-minutes="10"><strong>10</strong><span>minutes</span></button>
+            <button type="button" class="break-option" data-minutes="15"><strong>15</strong><span>minutes</span></button>
+            <button type="button" class="break-option" data-minutes="20"><strong>20</strong><span>minutes</span></button>
+            <button type="button" class="break-option" data-minutes="30"><strong>30</strong><span>minutes</span></button>
+          </div>
+          <form class="custom-break" id="custom-break-form" novalidate>
+            <input type="number" id="custom-break" min="1" max="120" placeholder="Other (min)" aria-label="Custom break in minutes">
+            <button type="submit" class="btn btn-primary btn-sm">Find food</button>
+          </form>
+          <label class="checkbox-label"><input type="checkbox" id="include-queue" checked> Include current café queue in the estimate</label>
+        </div>
+        <div id="break-queue" data-queue-widget></div>
+      </div>
+
+      <p class="break-summary" id="break-summary"></p>
+      <div class="card-grid" id="break-results"></div>
+      <p class="muted small" style="margin-top:20px">Times are estimates based on each item's preparation time and the orders saved in this browser. They are not guaranteed pickup times.</p>
+    </div>
+  </main>
+
+  <!-- Footer is created by js/common.js -->
+  <div id="site-footer"></div>
+
+  <script src="js/data.js"></script>
+  <script src="js/storage.js"></script>
+  <script src="js/common.js"></script>
+  <script src="js/cart.js"></script>
+  <script src="js/customization.js"></script>
+  <script src="js/menu.js"></script>
+  <script src="js/deals.js"></script>
+  <script src="js/queue.js"></script>
+  <script src="js/break-time.js"></script>
+</body>
+</html>

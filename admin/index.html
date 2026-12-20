@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dashboard – CampusBite Admin</title>
+  <link rel="icon" href="../assets/images/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/admin.css">
+</head>
+<!-- data-base="../" tells common.js that this page is one folder deeper -->
+<body class="admin-body" data-base="../" data-admin-page="dashboard">
+  <div class="admin-layout">
+    <!-- Sidebar is created by js/admin.js -->
+    <aside class="admin-sidebar" id="admin-sidebar"></aside>
+
+    <div class="admin-main">
+      <header class="admin-topbar">
+        <button type="button" id="sidebar-toggle" aria-label="Open menu"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button>
+        <h1>Dashboard Overview</h1>
+        <div id="admin-user"></div>
+      </header>
+
+      <main class="admin-content">
+        <div class="stat-grid" id="stat-cards"></div>
+
+        <div class="dash-grid">
+          <section class="card">
+            <div class="card-head"><h2>Recent orders</h2><a class="btn btn-outline btn-sm" href="orders.html">Manage orders</a></div>
+            <div id="recent-orders"></div>
+          </section>
+          <section>
+            <div id="admin-queue"></div>
+            <p class="muted small" style="margin-top:10px">Café workload is estimated from Pending, Accepted and Preparing orders.</p>
+          </section>
+        </div>
+
+        <div class="dash-grid">
+          <section class="card">
+            <div class="card-head"><h2>Sales – last 7 days</h2><a class="btn btn-outline btn-sm" href="reports.html">Full report</a></div>
+            <div id="weekly-sales"></div>
+          </section>
+          <section class="card">
+            <h2>Popular food items</h2>
+            <div id="popular-items"></div>
+          </section>
+        </div>
+      </main>
+    </div>
+  </div>
+
+  <script src="../js/data.js"></script>
+  <script src="../js/storage.js"></script>
+  <script src="../js/common.js"></script>
+  <script src="../js/admin.js"></script>
+  <script src="../js/queue.js"></script>
+  <script src="../js/admin-dashboard.js"></script>
+</body>
+</html>
